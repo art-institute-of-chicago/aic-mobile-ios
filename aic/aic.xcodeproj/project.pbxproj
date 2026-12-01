@@ -150,6 +150,10 @@
 		3099149B23A8385E00E32ACE /* InfoBuyTicketsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3099149A23A8385E00E32ACE /* InfoBuyTicketsView.swift */; };
 		8D919A752DD9363800FED627 /* GeneralCrashlyticsReport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D919A742DD9363800FED627 /* GeneralCrashlyticsReport.swift */; };
 		8DA06C292F3502FA00D15056 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DA06C282F3502FA00D15056 /* SceneDelegate.swift */; };
+		8DB4855C30BF30EF00C186FB /* floor1.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 8DB4855930BF30EF00C186FB /* floor1.pdf */; };
+		8DB4855D30BF30EF00C186FB /* floor2.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 8DB4855A30BF30EF00C186FB /* floor2.pdf */; };
+		8DB4855E30BF30EF00C186FB /* floor3.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 8DB4855B30BF30EF00C186FB /* floor3.pdf */; };
+		8DB4855F30BF30EF00C186FB /* floor0.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 8DB4855830BF30EF00C186FB /* floor0.pdf */; };
 		8DB858F32D8B6E11009E9B1B /* Array+AIC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DB858F22D8B6E11009E9B1B /* Array+AIC.swift */; };
 		E20B1C0829D525A90095E59C /* MapPointOfInterestType.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20B1C0729D525A90095E59C /* MapPointOfInterestType.swift */; };
 		E218869429C0036F00803FF9 /* UIApplication+KeyWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = E218869329C0036F00803FF9 /* UIApplication+KeyWindow.swift */; };
@@ -426,6 +430,10 @@
 		3099149A23A8385E00E32ACE /* InfoBuyTicketsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoBuyTicketsView.swift; sourceTree = "<group>"; };
 		8D919A742DD9363800FED627 /* GeneralCrashlyticsReport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneralCrashlyticsReport.swift; sourceTree = "<group>"; };
 		8DA06C282F3502FA00D15056 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		8DB4855830BF30EF00C186FB /* floor0.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = floor0.pdf; sourceTree = "<group>"; };
+		8DB4855930BF30EF00C186FB /* floor1.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = floor1.pdf; sourceTree = "<group>"; };
+		8DB4855A30BF30EF00C186FB /* floor2.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = floor2.pdf; sourceTree = "<group>"; };
+		8DB4855B30BF30EF00C186FB /* floor3.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = floor3.pdf; sourceTree = "<group>"; };
 		8DB858F22D8B6E11009E9B1B /* Array+AIC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Array+AIC.swift"; sourceTree = "<group>"; };
 		8DF14D322E6FD10300E22443 /* ci_post_clone.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = ci_post_clone.sh; sourceTree = "<group>"; };
 		E20B1C0729D525A90095E59C /* MapPointOfInterestType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapPointOfInterestType.swift; sourceTree = "<group>"; };
@@ -589,6 +597,7 @@
 		293D00731FA7C7EF00BF2C26 /* Assets */ = {
 			isa = PBXGroup;
 			children = (
+				8DB4855730BF30C900C186FB /* pdfs */,
 				2926F2162080075E00DE9D4A /* fonts */,
 				293D00AB1FA7CA6600BF2C26 /* video */,
 			);
@@ -874,6 +883,17 @@
 				306E6E0B2469CA4C00B17CA8 /* Search.strings */,
 			);
 			path = Localization;
+			sourceTree = "<group>";
+		};
+		8DB4855730BF30C900C186FB /* pdfs */ = {
+			isa = PBXGroup;
+			children = (
+				8DB4855830BF30EF00C186FB /* floor0.pdf */,
+				8DB4855930BF30EF00C186FB /* floor1.pdf */,
+				8DB4855A30BF30EF00C186FB /* floor2.pdf */,
+				8DB4855B30BF30EF00C186FB /* floor3.pdf */,
+			);
+			path = pdfs;
 			sourceTree = "<group>";
 		};
 		8DF14D312E6FD0CB00E22443 /* ci_scripts */ = {
@@ -1319,6 +1339,10 @@
 			files = (
 				29D6921C1FE0E92E00B61286 /* SeeAllExhibitionCell.xib in Resources */,
 				306E6E502469CA4D00B17CA8 /* LocationUI.strings in Resources */,
+				8DB4855C30BF30EF00C186FB /* floor1.pdf in Resources */,
+				8DB4855D30BF30EF00C186FB /* floor2.pdf in Resources */,
+				8DB4855E30BF30EF00C186FB /* floor3.pdf in Resources */,
+				8DB4855F30BF30EF00C186FB /* floor0.pdf in Resources */,
 				29846124203E3B19001E5378 /* NoResultsCell.xib in Resources */,
 				306E6E4A2469CA4D00B17CA8 /* Map.strings in Resources */,
 				E28F828E2C41879600E9AA62 /* Config.plist in Resources */,

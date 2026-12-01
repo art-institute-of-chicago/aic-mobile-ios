@@ -170,6 +170,12 @@ final class AppDataManager {
 		// URLs to download Floor Pdfs
 		let floorsURLs = dataParser.parseMapFloorsURLs(fromAppData: appData)
 
+		// If the app data doesn't include any floor pdf urls, fall back to the pdfs bundled with the app
+		if floorsURLs.isEmpty {
+			loadBundledMapFloorsPDFs()
+			return
+		}
+
 		guard floorsURLs.count == Common.Map.totalFloors else {
 			// If we couldn't parse all floor pdfs urls let the user know
 			self.notifyLoadFailure(withMessage: "Failed to load application data.")
@@ -178,12 +184,11 @@ final class AppDataManager {
 
 		for floorNumber in 0..<Common.Map.totalFloors {
             let staticURL = floorsURLs[floorNumber]
-            let floorSourceURL = URL(string: staticURL.absoluteString.replacing("172.20.28.120", with: "mobile-admin-test.artic.edu"))!
 
 			// Create destination URL for this floor
 			let cachesFolderURL = FileManager.default.urls(for: .cachesDirectory, in: .allDomainsMask).first!
 			let floorFolderURL = cachesFolderURL.appendingPathComponent("aicFloor\(floorNumber)/")
-			let floorDestinationURL = floorFolderURL.appendingPathComponent(floorSourceURL.lastPathComponent)
+			let floorDestinationURL = floorFolderURL.appendingPathComponent(staticURL.lastPathComponent)
             print("Saving PDF files to \(floorFolderURL)")
 
 			// If a pdf file already exists with the same name, load from caches folder
@@ -205,7 +210,7 @@ final class AppDataManager {
 				// Download new pdf file
 				let destination: DownloadRequest.Destination = { _, _ in (floorDestinationURL, [.removePreviousFile, .createIntermediateDirectories]) }
 
-				AF.download(floorSourceURL, to: destination).response { response in
+				AF.download(staticURL, to: destination).response { response in
 					self.numberMapFloorsLoaded += 1
 
 					if let floorURL = response.fileURL {
@@ -217,6 +222,20 @@ final class AppDataManager {
 					}
 				}
 			}
+		}
+	}
+
+	/// Loads the map floor pdfs bundled in Assets/pdfs (floor0.pdf = Lower Level, then floor1–floor3).
+	private func loadBundledMapFloorsPDFs() {
+		for floorNumber in 0..<Common.Map.totalFloors {
+			// Assets/pdfs is a group, so its pdfs are copied to the bundle root
+			guard let floorURL = Bundle.main.url(forResource: "floor\(floorNumber)", withExtension: "pdf") else {
+				notifyLoadFailure(withMessage: "Failed to load application data.")
+				return
+			}
+
+			numberMapFloorsLoaded += 1
+			addMapFloorURL(floorURL, floorNumber: floorNumber)
 		}
 	}
 
