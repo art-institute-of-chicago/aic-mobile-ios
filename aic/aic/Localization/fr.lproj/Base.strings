@@ -56,6 +56,9 @@
 
 "content_through_date" = "Par %@";
 
+/* Shown in place of an exhibition's end date when it has none */
+"content_ongoing" = "En cours";
+
 /* Currently not used in iOS */
 "event_buy_tickets_action" = "Acheter des billets";
 
