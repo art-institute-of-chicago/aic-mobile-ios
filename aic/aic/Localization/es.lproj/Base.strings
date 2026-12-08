@@ -59,6 +59,9 @@
 /* Shown in place of an exhibition's end date when it has none */
 "content_ongoing" = "En curso";
 
+/* Shown in place of an artwork's gallery when it is not on display */
+"currently_off_view" = "Actualmente no está exhibido";
+
 /* Currently not used in iOS */
 "event_buy_tickets_action" = "Comprar boletos";
 
