@@ -56,6 +56,12 @@
 
 "content_through_date" = "%@ 까지";
 
+/* Shown in place of an exhibition's end date when it has none */
+"content_ongoing" = "진행 중";
+
+/* Shown in place of an artwork's gallery when it is not on display */
+"currently_off_view" = "현재 전시 중";
+
 /* Currently not used in iOS */
 "event_buy_tickets_action" = "티켓구매";
 

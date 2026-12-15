@@ -86,7 +86,7 @@ class ExhibitionContentCell: UITableViewCell {
             if let endDate = exhibitionModel.endDate {
                 throughDateLabel.text = Common.Info.throughDateString(endDate: endDate)
             } else {
-                throughDateLabel.text = "Ongoing"
+                throughDateLabel.text = "content_ongoing".localized(using: "Base")
             }
 
 			if exhibitionModel.location == nil {

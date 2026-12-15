@@ -52,7 +52,7 @@ class SeeAllExhibitionCell: UICollectionViewCell {
                 lineHeight: 18
             )
         } else {
-            throughDateLabel.attributedText = "Ongoing".attributedString
+            throughDateLabel.attributedText = "content_ongoing".localized(using: "Base").attributedString
         }
     }
     private func setupAccessibility() {
