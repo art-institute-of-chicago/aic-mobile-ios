@@ -56,6 +56,12 @@
 
 "content_through_date" = "Through %@";
 
+/* Shown in place of an exhibition's end date when it has none */
+"content_ongoing" = "Ongoing";
+
+/* Shown in place of an artwork's gallery when it is not on display */
+"currently_off_view" = "Currently off view";
+
 /* Currently not used in iOS */
 "event_buy_tickets_action" = "Buy Tickets";
 

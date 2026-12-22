@@ -56,6 +56,12 @@
 
 "content_through_date" = "通過 %@";
 
+/* Shown in place of an exhibition's end date when it has none */
+"content_ongoing" = "进行中";
+
+/* Shown in place of an artwork's gallery when it is not on display */
+"currently_off_view" = "目前不展出";
+
 /* Currently not used in iOS */
 "event_buy_tickets_action" = "购票";
 
